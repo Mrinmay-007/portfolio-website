@@ -1,6 +1,25 @@
 [
   {
     "left": {
+      "image": "/images/projects/task-manager.png",
+      "title": "Task Manager",
+      "description": "A web application to manage Employee tasks , built with React ,FastAPI and MySQL.",
+      "codeLink": "https://github.com/Mrinmay-007/Task-Manager.git",
+      "liveLink": "https://task-manager-python-fastapi.vercel.app",
+      "cardStyle": "style1"
+    },
+    "right": {
+      "image": "/images/projects/PotatoCare.png",
+      "title": "PotatoCare",
+      "description": "A web application for potato disease detection using image processing techniques.",
+      "codeLink": "https://github.com/Mrinmay-007/PotatoCare.git",
+      "liveLink": "https://potatocare-web.vercel.app",
+      "cardStyle": "style2"
+    }
+  },
+
+  {
+    "left": {
       "image": "/images/projects/attendance_manager.png",
       "title": "AttendX",
       "description": "A web application to manage college attendance system , built with React ,FastAPI and MySQL.",
